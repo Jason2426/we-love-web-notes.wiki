@@ -1,6 +1,6 @@
 ## Welcome to the we-love-web-notes wiki!
 
-### [We Love Web met Tim Borst 🌐 ](https://github.com/Jason2426/we-love-web-notes/wiki/We--3-Web----Tim-Borst--%F0%9F%8C%90)
+### [We Love Web met Tim Borst 🌐 ](https://github.com/Jason2426/we-love-web-notes/wiki/We--love--Web----Tim-Borst--%F0%9F%8C%90)
 > Lees wat ik er van de We Love Web met Tim Borst vond. 
 
 ### [1.5.3 Opdracht 📝 ](https://github.com/Jason2426/we-love-web-notes/wiki/1.5.3-Opdracht)
