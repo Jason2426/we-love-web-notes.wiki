@@ -5,3 +5,6 @@
 
 ### [1.5.3 Opdracht 📝 ](https://github.com/Jason2426/we-love-web-notes/wiki/1.5.3-Opdracht)
 > Lees hier over de opdracht van sprint 4 waar ik onder andere beschrijf wat ik van andere squadleden heb geleerd en wat ik wel doe en nog niet zie bij andere squadleden.
+
+### [We Love Web met Julia Miocene 🌐 ]
+> Lees hier mijn aantekeningen van de we love web met Julia Miocene (over CSS) en wat ik er van vond. 
