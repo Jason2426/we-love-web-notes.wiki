@@ -2,13 +2,15 @@
 
 * [Writing on github ✍️  ](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
+* [Deploying github page 🛫 ](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
 ## Inspiratie bronnen 💡 
 
-[Dribbble 🏀 ](https://dribbble.com/tags/dribbble-shot)
+* [Dribbble 🏀 ](https://dribbble.com/tags/dribbble-shot)
 
-[Savee.it 🎨 ](https://savee.it/)
+* [Savee.it 🎨 ](https://savee.it/)
 
-[Medium Ⓜ️ ](https://medium.com/)
+* [Medium Ⓜ️ ](https://medium.com/)
 
 ## Instagram videos over HTML / CSS 📹 
 
