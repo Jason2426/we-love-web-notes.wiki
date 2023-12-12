@@ -5,7 +5,7 @@
 * [Deploying github page 🛫 ](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## Inspiratie bronnen 💡 
-> Om op leuke ideeen te komen en natuurlijk inspiratie op te doen.
+> Om op leuke ideeen te komen en natuurlijk om inspiratie op te doen.
 * [Dribbble 🏀 ](https://dribbble.com/tags/dribbble-shot)
 
 * [Savee.it 🎨 ](https://savee.it/)
