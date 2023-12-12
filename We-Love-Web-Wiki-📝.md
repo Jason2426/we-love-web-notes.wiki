@@ -1,3 +1,6 @@
+### [Bronnen 🔗 ](https://github.com/Jason2426/we-love-web-notes/wiki/Bronnen-%F0%9F%94%97)
+> Check hier een aantal leuke bronnen die ik gebruik voor onder andere het opdoen van inspiratie, maken van responsive elementen en meer 👨‍💻 
+
 ### [We Love Web met Tim Borst 🌐 ](https://github.com/Jason2426/we-love-web-notes/wiki/We--love--Web----Tim-Borst--%F0%9F%8C%90)
 > Lees wat ik er van de We Love Web met Tim Borst vond. 
 
