@@ -8,7 +8,7 @@
 
 [Savee.it 🎨 ](https://savee.it/)
 
-[Medium ](https://medium.com/)
+[Medium Ⓜ️ ](https://medium.com/)
 
 ## Instagram videos over HTML / CSS 📹 
 
