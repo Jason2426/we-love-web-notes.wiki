@@ -8,6 +8,8 @@
 
 [Savee.it 🎨 ](https://savee.it/)
 
+[Medium ](https://medium.com/)
+
 ## Instagram videos over HTML / CSS 📹 
 
 **Instagram account :** [BytesOfTheWeb](https://www.instagram.com/bytesoftheweb/)
