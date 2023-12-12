@@ -1,11 +1,11 @@
 ## Github bronnen
-
+> Handige github bronnen 
 * [Writing on github ✍️  ](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 * [Deploying github page 🛫 ](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## Inspiratie bronnen 💡 
-
+> Om op leuke ideeen te komen en natuurlijk inspiratie op te doen.
 * [Dribbble 🏀 ](https://dribbble.com/tags/dribbble-shot)
 
 * [Savee.it 🎨 ](https://savee.it/)
@@ -13,6 +13,7 @@
 * [Medium Ⓜ️ ](https://medium.com/)
 
 ## Instagram videos over HTML / CSS 📹 
+> Korte en duidelijke instagram videos over HTML & CSS
 
 **Instagram account :** [BytesOfTheWeb](https://www.instagram.com/bytesoftheweb/)
 
