@@ -2,7 +2,7 @@
 Op **15 December** kwam Julia Miocene langs om te vertellen waar voor werk ze nu doet en hoe ze erop is gekomen. 
 
 ## Aantekeningen ✍️ 
-
+Julia is een Product Designer, Google Developer Expert on Web en Pure CSS Animator. 
 
 Handige Bronnen van Julia 🍵 
 > Dit zijn bronnen om met CSS te oefenen en er beter in te worden volgens Julia
