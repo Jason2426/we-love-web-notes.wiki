@@ -13,8 +13,9 @@ Handige Bronnen van Julia 🍵
 * [100 days of CSS](https://100dayscss.com/)
 
 Werk van Julia 📘 
-* [Keyframes still w.i.p](https://keyframes.dev/index.html)
 * [Codepen](https://codepen.io/miocene)
+* [Keyframes still w.i.p](https://keyframes.dev/index.html)
+
 
 ***
 
