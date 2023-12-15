@@ -6,13 +6,13 @@ Op **15 December** kwam Julia Miocene langs om te vertellen waar voor werk ze nu
 ## Aantekeningen ✍️ 
 Julia is een Product Designer, Google Developer Expert on Web en Pure CSS Animator. Ze heeft zichzelf CSS aangeleerd met de onderstaande bronnen. 
 
-Handige Bronnen van Julia 🍵 
+**Handige Bronnen van Julia** 🍵 
 > Dit zijn bronnen om met CSS te oefenen en er beter in te worden volgens Julia
 * [Codepen](https://codepen.io/)
 * [CSS battle dev](https://cssbattle.dev/)
 * [100 days of CSS](https://100dayscss.com/)
 
-Werk van Julia 📘 
+**Werk van Julia** 📘 
 * [Codepen](https://codepen.io/miocene)
 * [Keyframes still w.i.p](https://keyframes.dev/index.html)
 
