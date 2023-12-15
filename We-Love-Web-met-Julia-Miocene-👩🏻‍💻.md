@@ -10,7 +10,7 @@ Handige Bronnen van Julia 🍵
 * [CSS battle dev](https://cssbattle.dev/)
 * [100 days of CSS](https://100dayscss.com/)
 
-Een website van Julia 📘 
+Werk van Julia 📘 
 * [Keyframes still w.i.p](https://keyframes.dev/index.html)
 
 ## Wat ik er van vond 👍 
