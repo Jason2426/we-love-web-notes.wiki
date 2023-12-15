@@ -21,4 +21,4 @@ Werk van Julia 📘
 
 
 ## Wat ik er van vond 👍 
-Er waren niet veel aantekeningen om te maken, het was volgends mij ook niet de bedoeling. Ze liet een aantal projectjes/werk zien en ik vond het indrukwekkend dat het allemaal gemaakt was met alleen CSS.
+Er waren niet veel aantekeningen om te maken, het was volgends mij ook niet de bedoeling. Ze liet een aantal projectjes/werk zien en ik vond het indrukwekkend dat het allemaal gemaakt was met alleen CSS. Daarnaast vond ik het knap dat ze zichzelf alles heeft aangeleerd over CSS animations.
