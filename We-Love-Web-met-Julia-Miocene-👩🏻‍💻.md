@@ -1,13 +1,14 @@
 ## Wat hij heeft verteld 🗣️ 
-Op **15 December** kwam Julia Miocene langs om te vertellen waar voor werk ze nu doet en hoe ze erop is gekomen.
+Op **15 December** kwam Julia Miocene langs om te vertellen waar voor werk ze nu doet en hoe ze erop is gekomen. 
 
 ## Aantekeningen ✍️ 
 
 
 Handige Bronnen van Julia 🍵 
+> Dit zijn bronnen om met CSS te oefenen en er beter in te worden volgens Julia
 * [Codepen](https://codepen.io/)
 * [CSS battle dev](https://cssbattle.dev/)
 * [100 days of CSS](https://100dayscss.com/)
 
 ## Wat ik er van vond 👍 
-Er waren niet veel aantekeningen om te maken, het was volgends mij ook niet de bedoeling. Ze liet een aantal projectjes/werk zien en ik vond het indrukwekkend dat het allemaal gemaakt was met alleen CSS, 
+Er waren niet veel aantekeningen om te maken, het was volgends mij ook niet de bedoeling. Ze liet een aantal projectjes/werk zien en ik vond het indrukwekkend dat het allemaal gemaakt was met alleen CSS. Voorbeelden van Julia's werk : [Codepen](https://codepen.io/miocene).
