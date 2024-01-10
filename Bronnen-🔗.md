@@ -23,3 +23,8 @@
 
 ***
 
+## Codepen bronnen
+> Codepen voorbeelden voor inspiratie en code.
+
+* [Scroll Snap Carousel](https://codepen.io/krijnhoetmer/pen/qBgGwLB)
+
