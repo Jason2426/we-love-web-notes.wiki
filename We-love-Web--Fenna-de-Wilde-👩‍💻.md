@@ -33,6 +33,6 @@ Ze vertelde dat dit erg essentiele dingen zijn voor het toegankelijk maken van d
 
 ## Wat ik er van vond 👍  
 
-Ik vond haar werk super inspirirend omdat ze veel animaties bij haar werk gebruikte en de combinatie van fotografie en animaties was erg vet om te zien ik zou graag ook dit soort websites willen kunnen maken. 
+Ik vond haar werk super inspirirend omdat ze veel animaties bij haar werk gebruikt en de combinatie van fotografie en animaties waren erg vet om samen te zien ik zou graag ook dit soort websites willen kunnen maken. 
 
 
