@@ -10,3 +10,6 @@
 ### [We Love Web / Julia Miocene 🌐 ](https://github.com/Jason2426/we-love-web-notes/wiki/We-Love-Web-met-Julia-Miocene-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB)
 > Lees hier mijn aantekeningen van de we love web met Julia Miocene (over CSS) en wat ik er van vond. ]
 
+### [We love Web / Fenna de Wilde :accessibility: ](https://github.com/Jason2426/we-love-web-notes/wiki/We-love-Web----Fenna-de-Wilde)
+> Lees hier meer over de We Love Web met Fenna de Wilde.
+
