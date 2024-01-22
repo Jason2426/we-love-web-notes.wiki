@@ -21,3 +21,14 @@ Fenna vertelde hierna over welke tools (frameworks en libraries) ze heeft gebrui
 * Framer motion
 > Voor animatie library voor React.JS
 
+Lijst met dingen die ze altijd probeert toe te passen op het maken van een website 
+* Correcte Semantiek
+* De focus state voor keyboard gebruikers 
+* Keyboard navigatie voor caroussels
+* Goede kleurcontrasten, lettergroottes(font-sizes) en lijnlengtes (line-height)
+* Alt texten bij afbeeldingen 
+* Aria Attributes
+
+Ze vertelde dat dit erg essentiele dingen zijn voor het toegankelijk maken van de website en dat eigenlijk elke developer hier meer op zou moeten letten. 
+
+
