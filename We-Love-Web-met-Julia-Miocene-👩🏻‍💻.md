@@ -1,4 +1,4 @@
-## Wat hij heeft verteld 🗣️ 
+## Wat ze heeft verteld 🗣️ 
 Op **15 December** kwam Julia Miocene langs om te vertellen waar voor werk ze nu doet en hoe ze erop is gekomen. 
 
 ***
