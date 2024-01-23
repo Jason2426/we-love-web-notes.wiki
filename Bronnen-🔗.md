@@ -28,3 +28,7 @@
 
 * [Scroll Snap Carousel](https://codepen.io/krijnhoetmer/pen/qBgGwLB)
 
+## Vette css animaties 🎥 
+
+[CSS text scroll reveal](https://www.youtube.com/watch?v=d10GaL6F-lA&list=PLsLICo3qJ0Yjm-O6p0mm-7y5N1u_hICvU&index=10&t=15s)
+
