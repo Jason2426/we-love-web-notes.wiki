@@ -1,4 +1,4 @@
-## Github bronnen
+## Github bronnen 🐱 
 > Handige github bronnen 
 * [Writing on github ✍️  ](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
@@ -23,12 +23,24 @@
 
 ***
 
-## Codepen bronnen
+## Codepen bronnen ✏️ 
 > Codepen voorbeelden voor inspiratie en code.
 
 * [Scroll Snap Carousel](https://codepen.io/krijnhoetmer/pen/qBgGwLB)
 
 ***
+
+## Grid layouts
+> Bruikbare informatie voor het maken van grid layouts.
+
+* [Interactive guide to grid](https://www.joshwcomeau.com/css/interactive-guide-to-grid/)
+
+* [Grids by example](https://gridbyexample.com)
+
+* [Grid examples](https://labs.jensimmons.com)
+
+***
+
 
 ## Vette css animaties 🎥 
 > Vette CSS animaties voor later gebruik 👀 
